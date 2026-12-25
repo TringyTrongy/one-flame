@@ -12,27 +12,27 @@ A flat mirror shows you the flame only if it faces exactly halfway between you a
 
 ## The sums
 
-For every piece, `src/hall.js` looks for the spot where the glass faces halfway between eye and flame. If that spot is on the piece, you see a flame there. The tests bounce the light back to check it.
+For every piece, `src/hall.js` looks for the spot where the glass faces halfway between eye and flame. If that spot is on the piece, you see a flame there. The tests bounce the light back to check it. In nearly flat glass it also tries the tip and the foot of the flame, since you may see only part of it.
 
 Flames in the whole room, with the candle in one place, for pieces about 5 cm across:
 
 | Bulge | Flames |
 |---|---|
-| Flat | 1 |
-| 1 mm | 179 |
-| 2 mm | 500 |
-| 3 mm | 997 |
-| 4 mm | 1,644 |
-| 5 mm | 2,409 |
-| 6 mm | 3,240 |
+| Flat | 3 |
+| 1 mm | 174 |
+| 2 mm | 502 |
+| 3 mm | 1,028 |
+| 4 mm | 1,710 |
+| 5 mm | 2,472 |
+| 6 mm | 3,356 |
 
 The page counts only the ones in view, so its number is smaller.
 
 ## What it leaves out
 
 - Mirrors show the flame to you but not to each other. A real hall would have more.
-- Every piece bulges by the same amount and is set slightly crooked, by an amount I chose. I have not measured real ones.
-- The sparks are drawn a little larger than they would be, so that a screen can show them.
+- Every piece is cut from the same curve and set slightly crooked, by amounts I chose. I have not measured real ones.
+- The sparks are drawn larger than they would be, so that a screen can show them, and some are brighter than others by a fixed random amount.
 - The room and the pattern are mine. It is not a model of the Sheesh Mahal at Amer.
 - Drawing the hall needs WebGL 2.
 
